@@ -11,3 +11,4 @@ def test_bell_circuit_only_measures_00_or_11():
     result = sampler.run([qc], shots=1000).result()
     counts = result[0].data.meas.get_counts()
     assert set(counts) == {'00', '11'}
+    

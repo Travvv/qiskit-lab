@@ -15,3 +15,4 @@ if __name__ == "__main__":
     sampler = SamplerV2(seed=42)
     result = sampler.run([qc], shots=1000).result()
     print(result[0].data.meas.get_counts())
+    
