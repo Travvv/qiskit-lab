@@ -1,0 +1,13 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "qiskit-lab"
+version = "0.1.0"
+description = "Learning Qiskit with professional engineering practices"
+requires-python = ">=3.14"
+dependencies = [
+    "qiskit>=2.6",
+    "qiskit-aer>=0.18",
+]
